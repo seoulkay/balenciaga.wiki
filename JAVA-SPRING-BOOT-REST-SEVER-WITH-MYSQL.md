@@ -1,0 +1,7 @@
+https://www.javahelps.com/2017/11/restful-crud-with-java-and-mysql-in.html
+
+
+http://localhost:8080/profile/users
+실행과 같이 다 정의 되어 있다.
+
+{ "alps" : { "version" : "1.0", "descriptors" : [ { "id" : "user-representation", "href" : "http://localhost:8080/profile/users", "descriptors" : [ { "name" : "password", "type" : "SEMANTIC" }, { "name" : "name", "type" : "SEMANTIC" }, { "name" : "email", "type" : "SEMANTIC" } ] }, { "id" : "create-users", "name" : "users", "type" : "UNSAFE", "rt" : "#user-representation" }, { "id" : "get-users", "name" : "users", "type" : "SAFE", "rt" : "#user-representation", "descriptors" : [ { "name" : "page", "doc" : { "value" : "The page to return.", "format" : "TEXT" }, "type" : "SEMANTIC" }, { "name" : "size", "doc" : { "value" : "The size of the page to return.", "format" : "TEXT" }, "type" : "SEMANTIC" }, { "name" : "sort", "doc" : { "value" : "The sorting criteria to use to calculate the content of the page.", "format" : "TEXT" }, "type" : "SEMANTIC" } ] }, { "id" : "get-user", "name" : "user", "type" : "SAFE", "rt" : "#user-representation" }, { "id" : "update-user", "name" : "user", "type" : "IDEMPOTENT", "rt" : "#user-representation" }, { "id" : "delete-user", "name" : "user", "type" : "IDEMPOTENT", "rt" : "#user-representation" }, { "id" : "patch-user", "name" : "user", "type" : "UNSAFE", "rt" : "#user-representation" } ] } }
